@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NICO｜はじめてのWEB集客（リニューアル案B 道具）</title>
+<meta name="description" content="WEB集客をはじめて行う会社のための、集客用ホームページ（LP）制作＋WEB広告運用。広告費40,000円分込みで税込110,000円。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@500;700;800;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--base:#EFE9DD;--ink:#1D1D1B;--sub:#55524B;--ai:#203A5E;--shu:#CF4A26;--kara:#E2B23A;--pale:#F6E7BF;--h:"M PLUS 1",sans-serif;--b:"BIZ UDPGothic",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--base);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.9;letter-spacing:.02em;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.pull,.voices p,.say,.wl li,summary,.flow b,.loop{word-break:auto-phrase;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.nw{white-space:nowrap}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+.obj{mix-blend-mode:multiply;pointer-events:none;user-select:none}
+h1,h2,h3{font-family:var(--h);font-weight:900;letter-spacing:.01em}
+h2{font-size:clamp(2rem,5.2vw,4rem);line-height:1.22}
+.sub{color:var(--sub)}
+.small{font-size:.82rem;color:var(--sub);line-height:1.75}
+.btn{display:inline-flex;align-items:center;gap:.6em;background:var(--ai);color:#fff;font-family:var(--h);font-weight:800;font-size:1.1rem;text-decoration:none;padding:16px 30px;border-radius:999px;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--shu);transform:translateY(-2px)}
+.btn::after{content:"→"}
+.lnk{font-family:var(--h);font-weight:800;text-decoration:none;background:linear-gradient(transparent 62%,var(--kara) 62%);padding:0 .1em}
+section{padding:110px 0;position:relative}
+/* ヘッダー：線も箱もなし */
+.top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px 28px}
+.logo{font-family:var(--h);font-weight:900;font-size:1.7rem;letter-spacing:.06em}
+.logo small{font-size:.72rem;font-weight:700;letter-spacing:.1em;margin-left:.8em;color:var(--sub)}
+/* 最初の画面 */
+.hero{padding:120px 0 40px;min-height:100svh;display:flex;align-items:center;overflow-x:clip}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(3rem,10vw,8.6rem);line-height:1.06;letter-spacing:-.01em;position:relative;z-index:2}
+.hero h1 span{display:block}
+.hero h1 .s{color:var(--shu)}
+.hero .who{font-family:var(--h);font-weight:700;font-size:clamp(1.05rem,1.8vw,1.35rem);line-height:1.7;margin:28px 0 26px;max-width:26em;position:relative;z-index:2}
+.hero .phone{position:absolute;right:-12%;top:-16%;width:min(54vw,700px);transform:rotate(9deg);z-index:1}
+.hero .keys{position:absolute;right:30%;bottom:-24%;width:min(22vw,270px);transform:rotate(-14deg);z-index:1}
+.priceline{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 28px;position:relative;z-index:2}
+.priceline .n{font-family:var(--h);font-weight:900;font-size:clamp(2.8rem,6vw,4.8rem);line-height:1;color:var(--shu)}
+.priceline .n small{font-size:.32em;color:var(--ink);margin-left:.2em}
+.priceline p{font-size:.95rem;line-height:1.65}
+.media{display:flex;flex-wrap:wrap;gap:6px 22px;margin:22px 0 30px;font-family:var(--h);font-weight:700;font-size:.95rem;position:relative;z-index:2}
+.media span::before{content:"● ";color:var(--kara)}
+.note1{font-size:.76rem;color:var(--sub);margin-top:14px;max-width:44em;position:relative;z-index:2}
+/* 悩み */
+.worry h2{margin-bottom:46px}
+.wl{list-style:none;font-family:var(--h);font-weight:800;font-size:clamp(1.35rem,3vw,2.3rem);line-height:1.45}
+.wl li{margin-bottom:.55em;display:flex;gap:.6em;align-items:baseline}
+.wl li:nth-child(2n){padding-left:8%}
+.wl li:nth-child(3n){padding-left:16%}
+.wl li::before{content:"";flex:0 0 .6em;height:.6em;border-radius:50%;background:var(--kara);transform:translateY(-.05em)}
+.reply{margin-top:50px;font-family:var(--h);font-weight:700;font-size:clamp(1.1rem,2vw,1.4rem);line-height:1.75;max-width:30em;color:var(--ai)}
+/* 3つの質問 */
+.quiz{background:var(--pale)}
+.quiz h2{margin-bottom:12px}
+.qrow{margin-top:40px}
+.qrow p{font-family:var(--h);font-weight:800;font-size:1.15rem;margin-bottom:10px}
+.qrow p b{color:var(--shu);margin-right:.5em}
+.chips{display:flex;flex-wrap:wrap;gap:8px 26px}
+.chips button{font-family:var(--h);font-weight:800;font-size:clamp(1.2rem,2.6vw,1.9rem);background:none;border:0;color:#9A927F;cursor:pointer;padding:0 .1em;line-height:1.4}
+.chips button:hover{color:var(--ink)}
+.chips button[aria-pressed=true]{color:var(--ink);background:linear-gradient(transparent 58%,var(--kara) 58%)}
+#qout{margin-top:46px;font-family:var(--h);font-weight:700;font-size:1.2rem;line-height:1.8;max-width:36em;min-height:3em}
+#qout b{color:var(--shu)}
+/* 5つのサポート */
+.sv-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 60px;align-items:flex-end;margin-bottom:40px}
+.sv-h p{max-width:26em}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 60px;align-items:center;margin-top:30px}
+.step:nth-of-type(even) .pic{order:2}
+.step .pic{position:relative}
+.step .pic img{width:min(100%,440px);margin:0 auto}
+.step .pic b{position:absolute;left:4%;top:2%;font-family:var(--h);font-weight:900;font-size:clamp(4rem,10vw,8rem);line-height:1;color:var(--kara);opacity:.9;z-index:-1}
+.step .verb{font-family:var(--h);font-weight:800;color:var(--shu);font-size:1rem;letter-spacing:.12em}
+.step h3{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:4px 0 12px}
+.step p{font-size:1.02rem;max-width:28em}
+.loop{margin-top:60px;font-family:var(--h);font-weight:800;font-size:clamp(1.1rem,2.4vw,1.7rem);line-height:1.6;text-align:center}
+.loop i{font-style:normal;color:var(--shu)}
+/* 型（藍の面） */
+.navy{background:var(--ai);color:#F2EEE5}
+.navy .sub,.navy .small{color:#BFC7D3}
+.kata{display:grid;grid-template-columns:repeat(2,1fr);gap:46px 80px;margin-top:56px;counter-reset:k}
+.kata div{position:relative;padding-left:76px}
+.kata div::before{counter-increment:k;content:counter(k,decimal-leading-zero);position:absolute;left:0;top:-.08em;font-family:var(--h);font-weight:900;font-size:3rem;line-height:1;color:var(--kara)}
+.kata h3{font-size:1.4rem;line-height:1.4;margin-bottom:6px}
+.kata p{font-size:.97rem;color:#D9DEE6}
+.doors{margin-top:80px;display:flex;flex-wrap:wrap;gap:24px 70px;align-items:baseline}
+.doors h3{font-size:1.7rem;flex:1 0 100%}
+.doors p{font-family:var(--h);font-weight:700;font-size:1.05rem}
+.doors p b{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--kara);line-height:1.3}
+/* デザイン例 */
+.strip{display:flex;gap:34px;overflow-x:auto;padding:30px max(24px,calc((100vw - 1180px)/2)) 40px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.strip figure{flex:0 0 190px;scroll-snap-align:start;margin:0}
+.strip figure:nth-child(odd){transform:rotate(-2deg)}
+.strip figure:nth-child(even){transform:rotate(1.6deg) translateY(16px)}
+.strip img{width:100%;border-radius:18px;box-shadow:0 18px 30px -18px rgba(30,25,15,.6)}
+.strip figcaption{font-size:.8rem;line-height:1.6;margin-top:12px}
+.strip figcaption b{display:block;font-family:var(--h);font-weight:800;font-size:.92rem}
+.strip figcaption a{color:var(--shu)}
+.three{display:flex;flex-wrap:wrap;gap:16px 60px;margin-top:26px;font-family:var(--h);font-weight:700}
+.three span b{color:var(--shu);margin-right:.4em}
+/* 料金：筆算 */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 70px;align-items:center;margin-top:20px}
+.sum{font-family:var(--h);font-weight:900;font-size:clamp(2.2rem,4.4vw,3.8rem);white-space:nowrap;line-height:1.15;text-align:right;font-variant-numeric:tabular-nums}
+.sum div{display:flex;justify-content:flex-end;align-items:baseline;gap:.4em}
+.sum small{font-size:.3em;font-weight:700;color:var(--sub);text-align:left;width:11em;line-height:1.4;white-space:normal}
+.sum .plus{color:var(--shu)}
+.sum .total{border-top:6px solid var(--ink);margin-top:.12em;padding-top:.1em;color:var(--shu)}
+.calc .abacus{width:min(100%,460px);margin:0 auto}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:40px 70px;margin-top:90px}
+.why .w{font-family:var(--h);font-weight:900;font-size:clamp(3rem,7vw,5.5rem);line-height:1;color:var(--kara)}
+.why h3{font-size:1.4rem;margin:8px 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:40px;position:relative}
+.flow::before{content:"";position:absolute;left:0;right:0;top:1.6rem;height:3px;background:var(--ink)}
+.flow div{position:relative}
+.flow b{display:inline-block;font-family:var(--h);font-weight:900;font-size:2.2rem;line-height:1;background:var(--base);padding-right:12px;color:var(--shu)}
+.flow h3{font-size:1.2rem;margin:16px 0 6px;line-height:1.45}
+.flow p{font-size:.93rem}
+/* FAQ */
+.faq details{padding:22px 0 18px;border-bottom:2px dotted #BDB49F}
+.faq summary{font-family:var(--h);font-weight:800;font-size:clamp(1.1rem,2vw,1.35rem);cursor:pointer;list-style:none;display:flex;gap:16px;align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";color:var(--shu);font-weight:900}
+.faq details p{margin:10px 0 0 1.9em;max-width:46em}
+/* 相談 */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 80px;align-items:start}
+.contact .env{width:min(100%,420px);margin:30px auto 0;transform:rotate(-6deg)}
+form{display:grid;gap:22px}
+label{display:block;font-family:var(--h);font-weight:700;font-size:.95rem}
+label em{font-style:normal;color:var(--shu);font-size:.8rem;margin-left:.5em}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea{display:block;width:100%;margin-top:4px;background:#FBF8F2;border:0;border-bottom:3px solid var(--ink);border-radius:6px 6px 0 0;font:inherit;font-size:1.05rem;padding:10px 12px}
+textarea{min-height:6em;resize:vertical}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--shu);background:#fff}
+.agree{display:flex;gap:10px;align-items:center}
+.agree input{width:20px;height:20px;accent-color:var(--shu)}
+.err{color:var(--shu);font-size:.88rem;min-height:1.2em}
+footer{padding:60px 0 120px;background:var(--ink);color:#E9E4D8}
+footer .wrap{display:flex;flex-wrap:wrap;gap:30px 80px}
+footer dl{display:grid;grid-template-columns:7em 1fr;gap:6px 16px;font-size:.88rem}
+footer dt{color:#A39C8C}
+.fixed{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 12px 28px -10px rgba(0,0,0,.5);transition:opacity .3s,transform .3s}
+.fixed.hide{opacity:0;transform:translateY(16px);pointer-events:none}
+@media(max-width:860px){
+ section{padding:76px 0}
+ .top{padding:16px 18px}.logo small{display:none}
+ .hero{padding:96px 0 70px;min-height:0}
+ .hero .phone{width:62vw;right:-14vw;top:-30px;opacity:.95}
+ .hero .keys{display:none}
+ .hero h1{font-size:clamp(2.7rem,13.4vw,4rem)}
+ .hero .who{max-width:none;margin-top:22px}
+ .step,.calc,.why,.contact .wrap{grid-template-columns:1fr}
+ .step:nth-of-type(even) .pic{order:0}
+ .step .pic img{width:70%}
+ .step{margin-top:50px}
+ .kata{grid-template-columns:1fr;gap:34px}
+ .kata div{padding-left:64px}.kata div::before{font-size:2.5rem}
+ .sum{text-align:left}
+ .sum{font-size:2.5rem}
+ .sum div{flex-direction:column;align-items:flex-start;gap:0;margin-bottom:6px}
+ .sum small{order:-1;width:auto;font-size:.34em}
+ .flow{grid-template-columns:1fr 1fr;gap:34px 20px}
+ .flow::before{display:none}
+ .wl li:nth-child(2n),.wl li:nth-child(3n){padding-left:0}
+ .contact .env{width:60%;margin:0 auto}
+ .fixed{left:16px;right:16px;bottom:14px;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><span class="logo">NICO<small>集客用ホームページ制作＋WEB広告運用</small></span><a class="lnk" href="#contact">相談する</a></header>
+
+<section class="hero" id="top">
+ <div class="wrap">
+  <img class="obj phone" src="img/b1_phone.webp" alt="" width="1024" height="1024" fetchpriority="high">
+  <img class="obj keys" src="img/b6_keys.webp" alt="" width="1024" height="1024">
+  <h1><span>最初の1件は、</span><span class="s">ここから。</span></h1>
+  <p class="who">WEB集客をはじめて行う会社のための、集客用ホームページ（LP）＋WEB広告。用語がわからなくても大丈夫です。</p>
+  <div class="priceline">
+   <p class="n">110,000円<small>税込</small></p>
+   <p>制作も広告運用も、<br>広告費40,000円分まで込み。</p>
+  </div>
+  <p class="media"><span>Facebook・Instagram広告</span><span>Google広告</span><span>検索キーワード広告</span></p>
+  <a class="btn" href="#contact">無料で相談する</a>
+  <p class="note1">AI活用で、業界最安値級※1。　※1 集客用ホームページ制作と広告運用のセット価格として。2026年10月 当社調べ。</p>
+ </div>
+</section>
+
+<section class="worry">
+ <div class="wrap">
+  <h2>WEBから問い合わせが来ない。<br><span style="color:var(--sub)">でも、何から？</span></h2>
+  <ul class="wl">
+   <li>ホームページを作ったことがない</li>
+   <li>会社案内のページはあるが、問い合わせにつながらない</li>
+   <li>自社の強みを、文章にできない</li>
+   <li>広告の出し方がわからない</li>
+   <li>制作会社と広告会社を、別々に探せない</li>
+   <li>高い費用をかける前に、小さく始めたい</li>
+  </ul>
+  <p class="reply">NICOは専門用語を使わず、事業のことを伺うところから始めます。原稿や写真がそろっていなくても、相談できます。</p>
+ </div>
+</section>
+
+<section class="quiz" id="q">
+ <div class="wrap">
+  <h2>3つ選ぶだけで、<br>相談したいことが見える。</h2>
+  <p class="sub">お名前や連絡先はここでは聞きません。選んだ内容は、下の相談フォームに書き写されます。</p>
+  <div class="qrow"><p><b>Q1</b>いま、ホームページはありますか？</p><div class="chips" data-q="1"><button type="button" data-v="ある・制作途中">ある・制作途中</button><button type="button" data-v="これから作りたい">これから作りたい</button></div></div>
+  <div class="qrow"><p><b>Q2</b>いちばん気になることは？</p><div class="chips" data-q="2"><button type="button" data-v="文章やデザインがしっくりこない">文章やデザインがしっくりこない</button><button type="button" data-v="人に見てもらう方法がわからない">人に見てもらう方法がわからない</button><button type="button" data-v="制作も広告も手が回らない">制作も広告も手が回らない</button></div></div>
+  <div class="qrow"><p><b>Q3</b>WEB広告の経験は？</p><div class="chips" data-q="3"><button type="button" data-v="はじめて">はじめて</button><button type="button" data-v="配信したことがある">配信したことがある</button></div></div>
+  <p id="qout" aria-live="polite">3つ選ぶと、ここに相談のポイントが出ます。</p>
+  <p class="small">結果は成果の予測ではありません。無料相談で確かめる項目の目安です。</p>
+ </div>
+</section>
+
+<section id="service">
+ <div class="wrap">
+  <div class="sv-h"><h2>作って終わらせない、<br>5つのサポート。</h2><p>設計して、つくって、届けて、振り返る。振り返りで見つけた直すところを次の設計に戻し、この流れを繰り返します。</p></div>
+  <div class="step"><div class="pic"><b>1</b><img class="obj" src="img/b2_notebook.webp" alt="" width="1024" height="1024" loading="lazy"></div><div><p class="verb">設計する</p><h3>ターゲット設計</h3><p>誰に、何を、どう伝えるか。届けたい相手と伝える軸を、一緒に決めます。</p></div></div>
+  <div class="step"><div class="pic"><b>2</b><img class="obj" src="img/b3_scissors.webp" alt="" width="1024" height="1024" loading="lazy"></div><div><p class="verb">つくる</p><h3>集客用ホームページ制作</h3><p>LP（ランディングページ）を、スマホで読みやすく、無料相談へ進みやすい文章・構成・デザインに仕上げます。</p></div></div>
+  <div class="step"><div class="pic"><b>3</b><img class="obj" src="img/b1_phone.webp" alt="" width="1024" height="1024" loading="lazy"></div><div><p class="verb">準備する</p><h3>WEB広告設定</h3><p>Facebook・Instagram広告、Google広告、検索キーワード広告から、事業に合う広告を選んで準備します。</p></div></div>
+  <div class="step"><div class="pic"><b>4</b><img class="obj" src="img/b4_megaphone.webp" alt="" width="1024" height="1024" loading="lazy"></div><div><p class="verb">届ける</p><h3>広告運用代行</h3><p>設定した相手へ広告を配信し、反応を見ながら調整します。運用期間は契約前に確認します。</p></div></div>
+  <div class="step"><div class="pic"><b>5</b><img class="obj" src="img/b5_loupe.webp" alt="" width="1024" height="1024" loading="lazy"></div><div><p class="verb">振り返る</p><h3>配信後レポート</h3><p>クリック、広告費、問い合わせの状況を振り返り、次に直すところを見つけます。</p></div></div>
+  <p class="loop">設計する <i>→</i> つくる <i>→</i> 準備する <i>→</i> 届ける <i>→</i> 振り返る <i>↺</i></p>
+ </div>
+</section>
+
+<section class="navy" id="knowhow">
+ <div class="wrap">
+  <h2>問い合わせが来るページには、<br><span style="color:var(--kara)">作り方の「型」</span>がある。</h2>
+  <p class="sub" style="margin-top:16px;max-width:40em">NICOが集客用ホームページ（LP）を作るときに守っている、7つのこと。順番と入口を整えると、伝わりやすくなります。</p>
+  <div class="kata">
+   <div><h3>最初の画面で、答えを見せる</h3><p>「誰の・何の悩みを・どう解決するか」をひと目で。相談ボタンも最初の画面に。</p></div>
+   <div><h3>してほしい行動は、1つに絞る</h3><p>「無料相談」「予約」など、ゴールを1つに。ほかのページへのリンクは増やしすぎません。</p></div>
+   <div><h3>相談ボタンは、迷う前に何度も</h3><p>最初・途中・最後に2〜4回。スマホでは画面下に固定すると、いつでも押せます。</p></div>
+   <div><h3>入力フォームは、短く</h3><p>目安は3〜5項目。質問が多いときは2〜3段に分けて、最初は選ぶだけに。</p></div>
+   <div><h3>申し込む前の不安を、先に消す</h3><p>料金・流れ・よくある質問を載せます。根拠やお客さまの声は、事実だけを丁寧に。</p></div>
+   <div><h3>業種ごとの広告ルールを守る</h3><p>医療・不動産・士業などは、表現や表記に決まりがあります。作る前に確認します。</p></div>
+   <div><h3>公開して終わりにしない</h3><p>広告の数字を見て、まず最初の画面から見直します。表示の速さもスマホで確認します。</p></div>
+  </div>
+  <div class="doors">
+   <h3>入口は、業種で変える。</h3>
+   <p>不動産の売却<b>かんたん査定</b></p>
+   <p>住宅の見学会<b>日時を選ぶ</b></p>
+   <p>士業の相談<b>電話・相談</b></p>
+  </div>
+ </div>
+</section>
+
+<section id="examples" style="padding-bottom:70px">
+ <div class="wrap">
+  <h2>業種が違えば、<br>伝え方も変わる。</h2>
+  <p style="max-width:40em;margin-top:16px">お客さまの悩みも、してほしい行動も、業種によって違います。だから見せ方もボタンも、業種に合わせてゼロから設計します。</p>
+  <div class="three"><span><b>●</b>テンプレートの使い回しはしない</span><span><b>●</b>予約・電話・LINE・診断など入口を合わせる</span><span><b>●</b>業種の広告ルールに沿って書く</span></div>
+ </div>
+ <div class="strip" id="strip" aria-label="デザイン例（横にスクロールできます）"></div>
+ <div class="wrap"><p class="small">← 横にスクロールできます　※掲載しているのはデザインのイメージです（架空の会社）。</p></div>
+</section>
+
+<section id="price" style="background:var(--pale)">
+ <div class="wrap">
+  <h2>広告費も含めて、<br>税込11万円。</h2>
+  <div class="calc">
+   <div class="sum" aria-label="制作と広告運用70,000円、広告費40,000円、合計110,000円">
+    <div><small>制作＋広告の設定・運用・レポート</small>70,000</div>
+    <div class="plus"><small>実際の広告費</small>＋40,000</div>
+    <div class="total"><small>ぜんぶ込み（税込）</small>110,000円</div>
+   </div>
+   <img class="obj abacus" src="img/b8_abacus.webp" alt="" width="1024" height="1024" loading="lazy">
+  </div>
+  <p style="max-width:44em;margin-top:40px">ターゲット設計、集客用ホームページ（LP）制作、WEB広告の設定・運用、配信後レポート、そして広告媒体へ支払う広告費40,000円分まで、最初から含めています。制作期間、広告運用期間、修正回数、対応範囲は無料相談のあとに確認します。追加ページ、撮影、特殊な機能、広告費の増額などは、着手前に別にお見積もりします。</p>
+  <div class="why">
+   <div><p class="w">AI</p><h3>下書きを速く作る</h3><p>業種や競合の調査、ページの構成案、文章の下書き、画像づくり。時間のかかる作業をAIに任せ、浮いた時間とコストを価格に回しています。</p></div>
+   <div><p class="w" style="color:var(--shu)">人</p><h3>あなたの事業に合わせて仕上げる</h3><p>お話を伺って内容を決め、文章とデザインを直し、表現のルールと品質を確かめます。広告の運用と最終判断も人が行います。</p></div>
+  </div>
+  <p class="small" style="margin-top:40px;max-width:52em">※1 2026年10月 当社調べ。WEB検索で集めた、集客用ホームページ（LP）制作と広告運用をセットで提供する会社の公開価格のうち、広告費を除いた最低契約期間の総額を比較。ホームページ制作だけ、広告運用だけのサービスとは比べていません。</p>
+ </div>
+</section>
+
+<section id="flow">
+ <div class="wrap">
+  <h2>相談から配信まで、4つ。</h2>
+  <div class="flow">
+   <div><b>1</b><h3>無料相談</h3><p>事業内容、いまの集客方法、困っていることを伺います。</p></div>
+   <div><b>2</b><h3>対応範囲と条件の確認</h3><p>制作内容、必要な素材、制作期間、広告運用期間、修正回数を決めます。</p></div>
+   <div><b>3</b><h3>制作・広告の準備</h3><p>内容を確かめていただきながら制作し、選んだ広告の配信を準備します。</p></div>
+   <div><b>4</b><h3>広告配信・レポート</h3><p>広告を配信し、計測できる結果をレポートにまとめます。</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="faq" style="padding-top:20px">
+ <div class="wrap">
+  <h2 style="margin-bottom:20px">よくある質問</h2>
+  <details><summary>LP（ランディングページ）とは何ですか？</summary><p>広告や検索から来た人が最初に見る、1枚の縦長のページです。問い合わせや予約など、してほしい行動を1つに絞って作ります。NICOでは、わかりやすく「集客用ホームページ」と呼んでいます。</p></details>
+  <details><summary>ホームページや広告の知識がなくても相談できますか？</summary><p>はい。専門用語を使わず、事業内容といまのお悩みを伺うところから始めます。</p></details>
+  <details><summary>すでにホームページがある場合も相談できますか？</summary><p>はい。いまの制作環境を確認し、作り直しや修正など、対応できる範囲をご案内します。</p></details>
+  <details><summary>デザイン例のような見た目にしてもらえますか？</summary><p>デザイン例は、業種ごとの作り分けを見ていただくためのイメージです。実際のデザインは、あなたの事業と届けたい相手に合わせて一から考えます。気になるデザイン例があれば、相談のときにお伝えください。</p></details>
+  <details><summary>どの広告を使いますか？</summary><p>Facebook・Instagram広告、Google広告、検索キーワード広告（調べている人に表示する広告）から、事業内容と届けたい相手に合わせて選びます。1つに絞るか組み合わせるかも、無料相談で一緒に決めます。</p></details>
+  <details><summary>税込110,000円以外に費用はかかりますか？</summary><p>基本セットには広告費40,000円分を含みます。追加ページ、撮影、特殊機能、広告費の増額などをご希望の場合は、着手前に別途お見積もりします。</p></details>
+  <details><summary>制作期間や広告運用期間はどれくらいですか？</summary><p>内容や素材の準備状況で異なります。制作期間、広告運用期間、修正回数は、お申し込み前に個別に確認します。</p></details>
+  <details><summary>必ず問い合わせが来ますか？</summary><p>問い合わせ数や広告の成果を保証するサービスではありません。広告の反応や計測できる問い合わせ状況を振り返り、改善の材料を整理します。</p></details>
+  <details><summary>依頼するか決めていなくても相談できますか？</summary><p>はい。現状とご希望を伺い、対応範囲や進め方を確認したうえでご検討いただけます。</p></details>
+ </div>
+</section>
+
+<section class="contact" id="contact" style="background:var(--pale)">
+ <div class="wrap">
+  <div>
+   <h2 style="font-size:clamp(1.8rem,3.4vw,2.7rem)">まずは<br><span class="nw">「WEBから</span><span class="nw">問い合わせが</span><span class="nw">ほしい」と、</span><br>聞かせてください。</h2>
+   <img class="obj env" src="img/b7_envelope.webp" alt="" width="1024" height="1024" loading="lazy">
+  </div>
+  <form id="form" novalidate>
+   <label>お名前<em>必須</em><input type="text" name="name" autocomplete="name" required></label>
+   <label>メールアドレス<em>必須</em><input type="email" name="email" autocomplete="email" required></label>
+   <label>会社名・屋号<input type="text" name="company" autocomplete="organization"></label>
+   <label>電話番号<input type="tel" name="tel" autocomplete="tel"></label>
+   <label>いまのホームページのURL<input type="url" name="url" placeholder="https://"></label>
+   <label>相談内容<textarea name="msg" id="msg"></textarea></label>
+   <label class="agree"><input type="checkbox" name="agree" required>個人情報の取り扱いに同意する<em>必須</em></label>
+   <p class="err" id="err" aria-live="polite"></p>
+   <div><button class="btn" type="submit">入力内容を確認する</button></div>
+   <p id="formMsg" class="small" aria-live="polite">現在、このフォームは準備中です。入力内容の確認だけを行い、送信はされません。</p>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div><p class="logo">NICO</p><p style="font-size:.85rem">集客用ホームページ制作＋WEB広告運用</p></div>
+  <dl>
+   <dt>事業者名</dt><dd>公開前に記載</dd>
+   <dt>所在地</dt><dd>公開前に記載</dd>
+   <dt>連絡先</dt><dd>公開前に記載</dd>
+   <dt>規約</dt><dd>プライバシーポリシー・特定商取引法に基づく表記（準備中）</dd>
+   <dt>写真</dt><dd>イメージです</dd>
+  </dl>
+ </div>
+</footer>
+<a class="btn fixed hide" id="fixed" href="#contact">無料で相談する</a>
+
+<script>
+const EX=[
+["A-1-1","美容医療","グランリュクス美容クリニック","無料カウンセリング予約"],
+["A-1-2","美容医療","ひなた皮フ科","初回カウンセリング予約"],
+["A-2-1","歯科","みなとみらい矯正歯科","3Dシミュレーション付き無料相談"],
+["A-2-2","歯科","さつき台デンタル","CT撮影付き無料相談（電話）"],
+["A-3-1","不動産","アーバンテラス千葉みなと","物件エントリー"],
+["A-3-2","不動産","ハマ不動産","無料査定の依頼"],
+["A-4-1","住宅・塗装","木の香ホーム","見学会の予約"],
+["A-4-2","住宅・塗装","プロテクト塗装","無料ドローン診断"],
+["A-5-1","採用","やすらぎ会","施設見学の予約・応募"],
+["A-5-2","採用","北関東ロジテック","応募（電話・LINE・フォーム）"],
+["A-6-1","士業","あおば総合法律事務所","無料相談（電話・LINE）"],
+["A-6-2","士業","さくら相続センター","無料相談の予約"],
+["A-7-1","スクール","CodeBridge","無料カウンセリング"],
+["A-7-2","スクール","Hello World!","無料体験レッスンの予約"]];
+document.getElementById('strip').innerHTML=EX.map(e=>`<figure><img src="../../examples/${e[0]}/thumb-sp.webp" alt="${e[2]}のスマホ画面のデザイン例" width="250" height="541" loading="lazy"><figcaption><b>${e[2]}</b>${e[1]}／${e[3]}<br><a href="../../examples/${e[0]}/index.html" target="_blank" rel="noopener">開く</a></figcaption></figure>`).join('');
+const ans={};
+document.querySelectorAll('.chips').forEach(c=>{c.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));c.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;c.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));ans[c.dataset.q]=b.dataset.v;show()})});
+function show(){
+ const n=Object.keys(ans).length,o=document.getElementById('qout');
+ if(n<3){o.textContent='あと'+(3-n)+'つ選ぶと、相談のポイントが出ます。';return}
+ const p=[];
+ p.push(ans[1]==='これから作りたい'?'はじめてのページを誰に向けて作るか':'いまのページのどこを直すか');
+ p.push({"文章やデザインがしっくりこない":"強みを言葉にして最初の画面に置くこと","人に見てもらう方法がわからない":"どの広告で誰に届けるか","制作も広告も手が回らない":"どこまでを任せていただくか"}[ans[2]]);
+ p.push(ans[3]==='はじめて'?'広告費40,000円分の使い方':'これまでの広告の反応');
+ o.innerHTML='無料相談では、<b>'+p.join('</b>、<b>')+'</b>を一緒に確かめましょう。　<a class="lnk" href="#contact">この内容で相談する</a>';
+ document.getElementById('msg').value='ホームページ：'+ans[1]+'\n気になること：'+ans[2]+'\nWEB広告：'+ans[3]+'\n';
+}
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,er=[];
+ if(!f.name.value.trim())er.push('お名前');if(!/^\S+@\S+\.\S+$/.test(f.email.value))er.push('メールアドレス');if(!f.agree.checked)er.push('個人情報の取り扱いへの同意');
+ document.getElementById('err').textContent=er.length?er.join('、')+'を確認してください。':'';
+ if(!er.length)document.getElementById('formMsg').textContent='入力内容に問題はありません。現在このフォームは準備中のため、送信はされません。';});
+const fx=document.getElementById('fixed'),seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));fx.classList.toggle('hide',seen.size>0)},{threshold:.05});
+io.observe(document.getElementById('top'));io.observe(document.getElementById('contact'));
+</script>
+</body>
+</html>
