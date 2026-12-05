@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>尼崎市のペット火葬・お見送り｜アイユーパートナーズ（下書き C案）</title>
+<meta name="description" content="アイユーパートナーズ｜兵庫県尼崎市のペット火葬・お見送りの相談窓口（公開前の下書き C案）。">
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#fbfaf6;
+  --white:#ffffff;
+  --ink:#22314a;
+  --sub:#66718a;
+  --sage:#5c7c66;
+  --sage2:#e7eee7;
+  --line:#dfe3e0;
+  --tbd:#c0561a;
+  --sans:"Yu Gothic","YuGothic","Hiragino Sans","Noto Sans JP","Meiryo",sans-serif;
+  --wrap:1180px;
+  --gut:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;font-size:16px;line-height:1.9;letter-spacing:.03em}
+img{max-width:100%;display:block}
+a{color:var(--sage)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.tbd{color:var(--tbd);border-bottom:1px dashed currentColor;white-space:nowrap;font-weight:600}
+.note{font-size:13px;color:var(--sub);line-height:1.8}
+.cap{font-size:11px;color:var(--sub);letter-spacing:.06em}
+.draft{background:var(--ink);color:#e9edf3;font-size:12.5px;padding:7px var(--gut);text-align:center;line-height:1.6}
+.draft b{color:#ffb27a}
+
+/* ヘッダー */
+.top{background:var(--white);border-bottom:1px solid var(--line)}
+.top .row1{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{text-decoration:none;color:var(--ink);font-weight:700;font-size:20px;letter-spacing:.12em;line-height:1.3}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--sage);letter-spacing:.16em}
+.top .acts{display:flex;align-items:center;gap:12px}
+.top .tel{text-align:right;line-height:1.4}
+.top .tel small{display:block;font-size:11px;color:var(--sub)}
+.top .tel strong{font-size:17px;letter-spacing:.04em}
+.pill{display:inline-block;background:var(--sage);color:#fff;text-decoration:none;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14px;letter-spacing:.08em;border:0;font-family:inherit;cursor:pointer}
+.pill:hover{background:#4d6b57}
+.pill.line{background:transparent;color:var(--sage);border:1.5px solid var(--sage)}
+.top nav{border-top:1px solid var(--line)}
+.top nav .wrap{display:flex;gap:30px;font-size:14px;overflow-x:auto;white-space:nowrap}
+.top nav a{color:var(--ink);text-decoration:none;padding:10px 0;display:inline-block}
+.top nav a:hover{color:var(--sage)}
+
+/* ヒーロー：写真を3枚組み */
+.hero{padding:48px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(26px,3.2vw,44px);font-weight:700;line-height:1.5;letter-spacing:.08em;margin:0 0 20px}
+.hero h1 .g{color:var(--sage)}
+.nw{white-space:nowrap}
+.hero .lead{margin:0 0 26px;max-width:28em}
+.teaser{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--sage);padding:16px 20px;margin:0 0 26px}
+.teaser small{display:block;font-size:12px;color:var(--sub)}
+.teaser b{font-size:30px;letter-spacing:.02em}
+.teaser b em{font-style:normal;font-size:14px;margin-left:2px}
+.teaser .ref{font-size:11.5px;color:var(--tbd);border:1px solid var(--tbd);padding:1px 7px;margin-left:8px;vertical-align:5px;white-space:nowrap}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .meta{font-size:13px;color:var(--sub);margin:18px 0 0}
+.mosaic{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);grid-template-rows:1fr 1fr;gap:12px;height:clamp(360px,40vw,520px)}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.mosaic figure:first-child{grid-row:1 / 3}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figure:first-child img{object-position:80% 50%}
+.mosaic .cap{position:absolute;left:8px;bottom:6px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+
+/* 3つのこと */
+.three{background:var(--sage2)}
+.three .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.three .wrap > div{padding:30px 28px}
+.three .wrap > div + div{border-left:1px solid #cfdbcf}
+.three b{display:block;font-size:13px;color:var(--sage);letter-spacing:.14em}
+.three h3{margin:2px 0 6px;font-size:18px}
+.three p{margin:0;font-size:14.5px;color:#46546b}
+
+/* 見出し */
+.sec{padding:96px 0}
+.sec.white{background:var(--white)}
+.hd{text-align:center;margin-bottom:44px}
+.hd .en{display:block;font-size:12px;letter-spacing:.34em;color:var(--sage);font-weight:700;margin-bottom:8px}
+h2{font-size:clamp(24px,2.8vw,34px);font-weight:700;letter-spacing:.08em;line-height:1.55;margin:0}
+.hd p{margin:12px auto 0;max-width:38em;color:var(--sub);font-size:14.5px}
+h3{font-weight:700;letter-spacing:.06em;line-height:1.6}
+
+/* 料金：体重を選ぶと3プランの金額が変わる */
+.weights{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 10px}
+.weights button{font:inherit;font-size:14.5px;font-weight:700;color:var(--ink);background:var(--white);border:1.5px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer;line-height:1.4}
+.weights button small{display:block;font-size:11px;font-weight:500;color:var(--sub)}
+.weights button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.weights button[aria-pressed="true"] small{color:#c9d2e0}
+.weights-note{text-align:center;margin:0 0 34px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.plan{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column}
+.plan figure{margin:0;position:relative;aspect-ratio:3/2;overflow:hidden}
+.plan figure img{width:100%;height:100%;object-fit:cover}
+.plan figure .cap{position:absolute;left:8px;bottom:6px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.plan .body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.plan .kind{font-size:12px;color:var(--sage);font-weight:700;letter-spacing:.12em}
+.plan h3{font-size:21px;margin:2px 0 6px}
+.plan p{margin:0 0 14px;font-size:14.5px;color:#46546b}
+.plan .amount{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.plan .amount small{display:block;font-size:12px;color:var(--sub)}
+.plan .amount b{font-size:36px;letter-spacing:.01em;line-height:1.3}
+.plan .amount b em{font-style:normal;font-size:15px;margin-left:2px}
+.plan .amount .ref{display:inline-block;font-size:11px;color:var(--tbd);border:1px solid var(--tbd);padding:0 7px;margin-left:6px;vertical-align:6px}
+.plan ul{list-style:none;margin:14px 0 0;padding:0;font-size:14px}
+.plan ul li{padding-left:22px;position:relative}
+.plan ul li::before{content:"";position:absolute;left:3px;top:.6em;width:9px;height:5px;border-left:2px solid var(--sage);border-bottom:2px solid var(--sage);transform:rotate(-45deg)}
+.plan ul li.no::before{border:0;content:"－";color:var(--sub);transform:none;top:0;left:2px}
+.fulltable{margin-top:36px;background:var(--white);border:1px solid var(--line)}
+.fulltable summary{cursor:pointer;padding:16px 22px;font-weight:700;list-style:none;position:relative}
+.fulltable summary::-webkit-details-marker{display:none}
+.fulltable summary::after{content:"＋";position:absolute;right:22px;color:var(--sage)}
+.fulltable[open] summary::after{content:"－"}
+.fulltable .inner{padding:0 22px 22px;overflow-x:auto}
+table.price{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+.price caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--sub);padding-bottom:8px}
+.price th,.price td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:right}
+.price th:first-child{text-align:left}
+.price thead th{font-size:13px;color:var(--sub);font-weight:700}
+.price tbody th small{display:block;font-weight:500;font-size:11.5px;color:var(--sub)}
+.incl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.incl div{background:var(--sage2);padding:20px 24px}
+.incl h3{font-size:15px;margin:0 0 6px}
+.incl ul{margin:0;padding-left:1.2em;font-size:14.5px}
+
+/* はじめに */
+.first{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:56px;align-items:center}
+.first figure{margin:0}
+.first figure img{border-radius:4px;width:100%;height:auto}
+.steps4{list-style:none;margin:22px 0 0;padding:0;counter-reset:s}
+.steps4 li{counter-increment:s;display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps4 li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--sage);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px}
+.steps4 h3{margin:0;font-size:16.5px}
+.steps4 p{margin:0;font-size:14.5px;color:#46546b}
+
+/* 見送りのかたち（説明） */
+.forms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.forms div{padding:24px 26px 6px 0}
+.forms div + div{padding-left:26px;border-left:1px solid var(--line)}
+.forms h3{margin:0 0 6px;font-size:18px}
+.forms p{margin:0;font-size:14.5px;color:#46546b}
+.where{margin-top:28px;background:var(--white);border:1px dashed #cdd5cf;padding:16px 22px;font-size:15px}
+
+/* 流れ */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.flow li{background:var(--white);border:1px solid var(--line);padding:22px 20px;position:relative}
+.flow .n{font-size:34px;font-weight:700;color:var(--sage);line-height:1}
+.flow h3{margin:8px 0 6px;font-size:16.5px}
+.flow p{margin:0;font-size:13.5px;color:#46546b}
+
+/* ギャラリー（写真を大きく並べる） */
+.gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(240px,26vw,380px);gap:12px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery .g1{grid-column:span 7}
+.gallery .g2{grid-column:span 5}
+.gallery .g3{grid-column:span 4}
+.gallery .g4{grid-column:span 8}
+.gallery .g2 img{object-position:50% 40%}
+.gallery .g4 img{object-position:80% 50%}
+.gallery .cap{position:absolute;left:8px;bottom:6px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.gallery figcaption.t{position:absolute;right:0;top:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:700;padding:6px 12px;letter-spacing:.06em}
+
+/* 約束・声 */
+.vows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.vows div{border-top:3px solid var(--sage);padding-top:16px}
+.vows b{font-size:13px;color:var(--sage);letter-spacing:.14em}
+.vows h3{margin:2px 0 6px;font-size:17px}
+.vows p{margin:0;font-size:14.5px;color:#46546b}
+.voice{margin-top:48px;background:var(--sage2);padding:24px 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.voice b{font-size:15px;white-space:nowrap}
+.voice p{margin:0;font-size:14.5px}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 28px;align-items:start}
+.faq details{background:var(--white);border:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 44px 16px 52px;position:relative;font-weight:700;font-size:15.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";position:absolute;left:18px;top:14px;color:var(--sage);font-size:19px;font-weight:700}
+.faq summary::after{content:"＋";position:absolute;right:18px;top:16px;color:var(--sage)}
+.faq details[open] summary::after{content:"－"}
+.faq .a{padding:0 22px 18px 52px;font-size:14.5px;color:#46546b}
+.faq .a p{margin:0}
+
+/* エリア */
+.area{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.area .map{background:var(--white);border:1px solid var(--line);padding:20px}
+.area h3{font-size:16px;margin:0 0 10px;padding-left:12px;border-left:4px solid var(--sage)}
+.chips{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:4px 16px;font-size:14px}
+dl.info{display:grid;grid-template-columns:180px minmax(0,1fr);margin:24px 0 0;background:var(--white);border:1px solid var(--line)}
+dl.info dt,dl.info dd{margin:0;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
+dl.info dt{background:#f4f6f4;font-weight:700;color:#46546b}
+dl.info dt:last-of-type,dl.info dd:last-of-type{border-bottom:0}
+
+/* 相談 */
+.consult-photo{position:relative;margin:0}
+.consult-photo img{width:100%;height:clamp(240px,30vw,420px);object-fit:cover}
+.consult-photo .cap{position:absolute;right:12px;bottom:8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.consult{background:var(--white);margin:-120px auto 0;position:relative;max-width:880px;padding:48px 56px;border:1px solid var(--line)}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 32px}
+.ways div{background:var(--sage2);padding:14px 16px;text-align:center}
+.ways b{display:block;font-size:15px}
+.ways p{margin:2px 0 0;font-size:13px}
+form.ask .f{margin-bottom:16px}
+form.ask label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+form.ask label em{font-style:normal;font-size:11px;color:#fff;background:var(--tbd);border-radius:3px;padding:1px 6px;margin-left:8px}
+form.ask input,form.ask select,form.ask textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#f7f8f6;border:1px solid #cdd3cf;border-radius:4px;padding:11px 12px}
+form.ask textarea{min-height:110px;resize:vertical}
+form.ask input:focus,form.ask select:focus,form.ask textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.submit{text-align:center;margin-top:8px}
+.submit .pill{padding:14px 48px;font-size:15px}
+.msg{min-height:1.5em;font-size:14px;color:var(--tbd);text-align:center;margin:10px 0 0}
+
+footer{background:var(--ink);color:#c9d2e0;padding:44px 0 110px;font-size:13px;margin-top:96px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer .brand{color:#fff}
+footer .tbd{color:#ffb27a}
+
+/* PCは右下に丸い相談ボタン、スマホは下のバー */
+.float{position:fixed;right:22px;bottom:22px;z-index:30;width:104px;height:104px;border-radius:50%;background:var(--sage);color:#fff;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:14px;line-height:1.35;text-align:center;letter-spacing:.06em;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.float small{font-size:10px;font-weight:500;opacity:.9}
+.dock{display:none}
+
+@media (max-width:960px){
+  .top .tel{display:none}
+  .hero .wrap,.first,.area{grid-template-columns:minmax(0,1fr);gap:32px}
+  .plans{grid-template-columns:minmax(0,1fr);gap:20px}
+  .plan{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+  .plan figure{aspect-ratio:auto;min-height:100%}
+  .forms{grid-template-columns:minmax(0,1fr)}
+  .forms div,.forms div + div{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .vows{grid-template-columns:minmax(0,1fr)}
+  .faq{grid-template-columns:minmax(0,1fr)}
+  .consult{margin-top:-60px;padding:36px 28px}
+}
+@media (max-width:640px){
+  :root{--gut:18px}
+  body{font-size:15.5px}
+  .top .acts .pill{display:none}
+  .brand{font-size:17px}
+  .top nav .wrap{gap:0 18px;font-size:13.5px;flex-wrap:wrap;white-space:normal}
+  .top nav a{padding:6px 0}
+  table.price{min-width:0;font-size:13px}
+  .price th,.price td{padding:10px 4px}
+  .fulltable .inner{padding:0 12px 16px}
+  .hero{padding:28px 0 44px}
+  .mosaic{height:auto;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto}
+  .mosaic figure:first-child{grid-column:1 / 3;grid-row:auto;aspect-ratio:3/2}
+  .mosaic figure{aspect-ratio:4/5}
+  .three .wrap{grid-template-columns:minmax(0,1fr)}
+  .three .wrap > div{padding:20px 0}
+  .three .wrap > div + div{border-left:0;border-top:1px solid #cfdbcf}
+  .sec{padding:64px 0}
+  .plan{display:flex}
+  .plan figure{aspect-ratio:3/2;min-height:0}
+  .weights button{padding:7px 13px;font-size:13.5px}
+  .incl,.two,.ways{grid-template-columns:minmax(0,1fr)}
+  .two{gap:0}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .gallery{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:auto}
+  .gallery .g1,.gallery .g4{grid-column:span 2;aspect-ratio:3/2}
+  .gallery .g2,.gallery .g3{grid-column:span 1;aspect-ratio:4/5}
+  .voice{grid-template-columns:minmax(0,1fr);gap:4px}
+  dl.info{grid-template-columns:minmax(0,1fr)}
+  dl.info dt{border-bottom:0;padding-bottom:2px}
+  .consult{margin:-40px 12px 0;padding:28px 18px}
+  .float{display:none}
+  .dock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);border-top:1px solid var(--line);padding:8px;gap:6px}
+  .dock a{text-align:center;text-decoration:none;border-radius:6px;padding:8px 4px;font-size:13.5px;font-weight:700;line-height:1.35;color:var(--ink);background:var(--sage2)}
+  .dock a.hot{background:var(--sage);color:#fff}
+  .dock small{display:block;font-size:10px;font-weight:500;opacity:.85}
+}
+</style>
+</head>
+<body>
+
+<div class="draft">公開前の下書き（C案）です。<b>オレンジの点線</b>の箇所は未確定、料金は参考価格、写真は生成AIによる仮画像です（この帯は公開時に削除）。</div>
+
+<header class="top">
+  <div class="wrap row1">
+    <a class="brand" href="#">アイユーパートナーズ<small>尼崎市 ペット火葬・お見送り</small></a>
+    <div class="acts">
+      <div class="tel"><small>お電話（受付：<span class="tbd">公開前に記載</span>）</small><strong><span class="tbd">電話番号 公開前に記載</span></strong></div>
+      <a class="pill" href="#contact">相談する</a>
+    </div>
+  </div>
+  <nav aria-label="ページ内の案内"><div class="wrap">
+    <a href="#price">料金</a><a href="#first">はじめに</a><a href="#forms">見送りのかたち</a><a href="#flow">流れ</a><a href="#faq">よくある質問</a><a href="#area">エリア</a><a href="#contact">ご相談</a>
+  </div></nav>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-title"><span class="nw">ありがとうを伝える、</span><br><span class="nw g">尼崎のペット火葬</span></h1>
+      <p class="lead">家族として過ごした時間に、きちんと区切りをつけられるように。料金の目安と見送り方を、このページでまとめてご案内しています。</p>
+      <div class="teaser"><small>個別火葬（お骨をお返し）〜0.5kgの場合</small><b>15,000<em>円〜（税込）</em></b><span class="ref">参考価格・確定前</span></div>
+      <div class="btns"><a class="pill" href="#price">体重別の料金を見る</a><a class="pill line" href="#contact">相談する</a></div>
+      <p class="meta">受付時間：<span class="tbd">公開前に記載</span>　定休日：<span class="tbd">公開前に記載</span></p>
+    </div>
+    <div class="mosaic">
+      <figure><img src="images/c1_hero.jpg" width="1536" height="1024" alt="朝の光が入る白い部屋の窓辺、花瓶とたたんだハーネス"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+      <figure><img src="images/c2_rabbit.jpg" width="1536" height="1024" alt="白いタオルの上で目を閉じて眠る小さなうさぎ"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+      <figure><img src="images/c4_bouquet.jpg" width="1024" height="1280" alt="白と淡い緑の小さな花束を両手で持つ"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="three" aria-label="ご相談の前に知っておきたいこと">
+  <div class="wrap">
+    <div><b>POINT 1</b><h3>料金は体の大きさで決まります</h3><p>体重の目安と見送り方の組み合わせで、金額が決まります。</p></div>
+    <div><b>POINT 2</b><h3>お骨を返すかどうかで方法が変わります</h3><p>個別火葬はお骨をお返しし、合同火葬は納骨先へ納めます。</p></div>
+    <div><b>POINT 3</b><h3>日取りは急がなくて大丈夫です</h3><p>からだを冷やしておけば、お別れの時間をとってから決められます。</p></div>
+  </div>
+</section>
+
+<section class="sec" id="price" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">PRICE</span><h2 id="price-title">体重を選ぶと、料金の目安が分かります</h2><p>すべて<span class="tbd">参考価格（確定前）</span>・税込です。区分と金額は開業までに見直して確定します。</p></div>
+    <div class="weights" role="group" aria-label="体重の目安を選ぶ" id="weights"></div>
+    <p class="weights-note note" id="weights-note">いま表示中：〜6kg（猫・小型犬など）</p>
+    <div class="plans">
+      <article class="plan">
+        <figure><img src="images/c4_bouquet.jpg" width="1024" height="1280" alt="花束を両手で持つ" loading="lazy"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+        <div class="body">
+          <span class="kind">そばで見守る</span><h3>立会い個別火葬</h3>
+          <p>ご家族が立ち会い、火葬のあとはお骨上げまで行っていただけます。</p>
+          <div class="amount"><small class="wlabel">〜6kgの場合</small><b data-plan="2">35,000<em>円</em></b><span class="ref">参考</span></div>
+          <ul><li>個別に火葬</li><li>お骨上げあり</li><li>お骨はお返し</li></ul>
+        </div>
+      </article>
+      <article class="plan">
+        <figure><img src="images/c5_shelf.jpg" width="1536" height="1024" alt="白い棚の小さな骨壺と花" loading="lazy"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+        <div class="body">
+          <span class="kind">おまかせする</span><h3>一任個別火葬</h3>
+          <p>お預かりして個別に火葬し、お骨を骨壺に納めてお返しします。</p>
+          <div class="amount"><small class="wlabel">〜6kgの場合</small><b data-plan="1">28,000<em>円</em></b><span class="ref">参考</span></div>
+          <ul><li>個別に火葬</li><li class="no">立会いなし</li><li>お骨はお返し</li></ul>
+        </div>
+      </article>
+      <article class="plan">
+        <figure><img src="images/c3_garden.jpg" width="1536" height="1024" alt="朝の小さな庭の草花と平たい石" loading="lazy"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+        <div class="body">
+          <span class="kind">みんなと一緒に</span><h3>合同火葬</h3>
+          <p>ほかのペットと一緒に火葬し、お骨は納骨先（<span class="tbd">確認中</span>）へ納めます。</p>
+          <div class="amount"><small class="wlabel">〜6kgの場合</small><b data-plan="0">18,000<em>円</em></b><span class="ref">参考</span></div>
+          <ul><li>合同で火葬</li><li class="no">お骨の返却なし</li><li class="no">立会いなし</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <details class="fulltable">
+      <summary>体重別の料金表をすべて見る（参考価格・確定前）</summary>
+      <div class="inner">
+        <table class="price">
+          <caption>すべて<span class="tbd">参考価格（確定前）</span>・税込</caption>
+          <thead><tr><th scope="col">体重の目安</th><th scope="col">合同火葬</th><th scope="col">一任個別火葬</th><th scope="col">立会い個別火葬</th></tr></thead>
+          <tbody id="price-rows"></tbody>
+        </table>
+      </div>
+    </details>
+
+    <div class="incl">
+      <div><h3>料金に含まれるもの（予定）</h3><ul><li>お迎え・お見送りの手配（範囲は<span class="tbd">確認中</span>）</li><li>火葬</li><li>骨壺・お骨袋（個別火葬の場合／<span class="tbd">確認中</span>）</li></ul></div>
+      <div><h3>別にかかることがあるもの</h3><ul><li>早朝・夜間のご依頼：<span class="tbd">有無・金額 確認中</span></li><li>対応エリア外への出張：<span class="tbd">有無・金額 確認中</span></li><li>納骨・メモリアル品：<span class="tbd">内容・金額 確認中</span></li></ul></div>
+    </div>
+    <p class="note" style="margin-top:14px">ご依頼の前に、かかる金額の合計をお伝えします（方針の文案／公開前に確認）。お支払い方法：<span class="tbd">公開前に記載</span></p>
+  </div>
+</section>
+
+<section class="sec white" id="first" aria-labelledby="first-title">
+  <div class="wrap first">
+    <div>
+      <div class="hd" style="text-align:left;margin-bottom:0"><span class="en">FIRST</span><h2 id="first-title">ご連絡の前に、<br>おうちでできること</h2></div>
+      <p style="margin:16px 0 0">突然のことで、何から手をつけてよいか分からなくて当然です。火葬の日取りが決まるまで、次のことをしておくと安心です。</p>
+      <ol class="steps4">
+        <li><div><h3>からだを整える</h3><p>まぶたと口をそっと閉じ、毛並みを整えます。手足は硬くなる前に、やさしく体のほうへ寄せておきます。</p></div></li>
+        <li><div><h3>冷やす</h3><p>保冷剤や氷をタオルで包み、お腹と頭のまわりにあてます。直接肌にふれさせないでください。</p></div></li>
+        <li><div><h3>下に敷く</h3><p>体から水分が出ることがあります。ペットシーツやタオルを下に敷いておきます。</p></div></li>
+        <li><div><h3>涼しい部屋に</h3><p>日の当たる場所や暖房の近くは避け、なるべく涼しい部屋に寝かせてあげてください。</p></div></li>
+      </ol>
+      <p class="note" style="margin-top:12px">季節や体の大きさによって変わります。迷ったときは、お電話でそのままお尋ねください。</p>
+    </div>
+    <figure><img src="images/c2_rabbit.jpg" width="1536" height="1024" alt="白いタオルの上で目を閉じて眠る小さなうさぎ" loading="lazy"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="forms" aria-labelledby="forms-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">STYLE</span><h2 id="forms-title">三つの見送り方の違い</h2><p>※提供する火葬方法の種類は<span class="tbd">確認中</span>です。</p></div>
+    <div class="forms">
+      <div><h3>立会い個別火葬</h3><p>ご家族がそばで見守り、最後のお別れをしてから火葬します。火葬のあとは、ご家族の手でお骨を骨壺へ納めていただきます。</p></div>
+      <div><h3>一任個別火葬</h3><p>お預かりして、こちらで個別に火葬します。お骨は骨壺に納めて、ご家族のもとへお返しします。</p></div>
+      <div><h3>合同火葬</h3><p>ほかのペットと一緒に火葬し、お骨は納骨先へまとめて納めます。お骨をお返しすることはできません。</p></div>
+    </div>
+    <p class="where">どこで火葬するか：ご自宅の近くまで火葬車でうかがうか、<span class="tbd">施設</span>へお越しいただくか <span class="tbd">公開前に記載</span></p>
+  </div>
+</section>
+
+<section class="sec white" id="flow" aria-labelledby="flow-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">FLOW</span><h2 id="flow-title">ご相談から、お骨をお返しするまで</h2></div>
+    <ol class="flow">
+      <li><span class="n">1</span><h3>ご相談</h3><p>お電話かフォームで。種類とおおよその体重、ご希望をうかがい、料金の合計をお伝えします。</p></li>
+      <li><span class="n">2</span><h3>日時と場所</h3><p>日時と、お迎えの場所（ご自宅・動物病院など）を決めます。</p></li>
+      <li><span class="n">3</span><h3>お別れ</h3><p>好きだったおやつやお花を添えて、最後の時間を。</p></li>
+      <li><span class="n">4</span><h3>火葬</h3><p>お選びの方法で火葬します。所要時間の目安：<span class="tbd">確認中</span></p></li>
+      <li><span class="n">5</span><h3>ご返骨</h3><p>個別火葬では、お骨を骨壺に納めてお返しします。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">IMAGE</span><h2 id="gallery-title">お見送りのイメージ</h2><p>写真はすべて仮画像（生成AI）です。実際の設備・お品物の写真に差し替える予定です。</p></div>
+    <div class="gallery">
+      <figure class="g1"><img src="images/c5_shelf.jpg" width="1536" height="1024" alt="白い棚に並ぶ骨壺と花、おもちゃのボール" loading="lazy"><figcaption class="t">ご返骨のあとに</figcaption><span class="cap">仮画像（生成AI）</span></figure>
+      <figure class="g2"><img src="images/c4_bouquet.jpg" width="1024" height="1280" alt="花束を両手で持つ" loading="lazy"><figcaption class="t">お花を添えて</figcaption><span class="cap">仮画像（生成AI）</span></figure>
+      <figure class="g3"><img src="images/c3_garden.jpg" width="1536" height="1024" alt="朝の小さな庭の片すみ" loading="lazy"><figcaption class="t">お庭での供養</figcaption><span class="cap">仮画像（生成AI）</span></figure>
+      <figure class="g4"><img src="images/c1_hero.jpg" width="1536" height="1024" alt="朝の光が入る窓辺" loading="lazy"><figcaption class="t">いつもの場所で</figcaption><span class="cap">仮画像（生成AI）</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="vows" aria-labelledby="vows-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">PROMISE</span><h2 id="vows-title">私たちが約束したいこと</h2><p>※方針の文案です。公開前に内容を確定してください。</p></div>
+    <div class="vows">
+      <div><b>01</b><h3>金額は、先にすべてお伝えする</h3><p>追加でかかるものも含めた合計を、ご依頼の前にお知らせします。</p></div>
+      <div><b>02</b><h3>お別れの時間を急がせない</h3><p>最後に声をかける時間、なでてあげる時間を大切にします。</p></div>
+      <div><b>03</b><h3>お骨の扱いをはっきり説明する</h3><p>どの方法なら、お骨がどこへ行くのかを、ご依頼の前にご説明します。</p></div>
+    </div>
+    <div class="voice"><b>お客さまの声</b><p>開業前のため、まだ掲載していません。実際にご利用いただいた方の声だけを、ご本人の了承をいただいたうえで載せていきます。</p></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">FAQ</span><h2 id="faq-title">よくあるご質問</h2></div>
+    <div class="faq">
+      <details><summary>夜や早朝でも相談できますか。</summary><div class="a"><p>受付時間は<span class="tbd">公開前に記載</span>です。時間外の対応と料金は<span class="tbd">確認中</span>です。</p></div></details>
+      <details><summary>表の料金のほかに、お金はかかりますか。</summary><div class="a"><p>別にかかるものがある場合は、ご依頼の前に合計金額としてお伝えします（内容は<span class="tbd">確認中</span>）。</p></div></details>
+      <details><summary>火葬に立ち会えますか。</summary><div class="a"><p>立会い個別火葬をお選びいただくと、そばで見守り、お骨上げをしていただけます。</p></div></details>
+      <details><summary>お骨は返してもらえますか。</summary><div class="a"><p>個別火葬（立会い・一任）はお返しします。合同火葬ではお返しできません。</p></div></details>
+      <details><summary>家まで迎えに来てもらえますか。</summary><div class="a"><p>お迎えの可否と範囲は<span class="tbd">確認中</span>です。動物病院からのお迎えも、あわせて公開前に記載します。</p></div></details>
+      <details><summary>一緒に入れてあげられるものはありますか。</summary><div class="a"><p>少しのおやつやお花、お手紙などは一緒にお入れできることが多いです。金属やプラスチック、厚い布製品などは、お控えいただく場合があります。</p></div></details>
+      <details><summary>亡くなってから、どのくらいの間に火葬すればよいですか。</summary><div class="a"><p>季節や状態によって変わります。からだを冷やしたうえで、気持ちが整う日取りを一緒に考えましょう。</p></div></details>
+      <details><summary>どんな動物でもお願いできますか。</summary><div class="a"><p>受け付けられる動物の種類と大きさは<span class="tbd">確認中</span>です。</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="area" aria-labelledby="area-title">
+  <div class="wrap">
+    <div class="hd"><span class="en">AREA</span><h2 id="area-title">対応エリア</h2></div>
+    <div class="area">
+      <div class="map"><img src="img/area.svg" width="640" height="760" alt="尼崎市の6地区（武庫・園田・立花・小田・大庄・中央）の位置関係を示す概略図" loading="lazy"><span class="cap">位置関係のイメージ（概略・縮尺なし）。図：プログラムで描画</span></div>
+      <div>
+        <h3>尼崎市内</h3>
+        <ul class="chips"><li>中央地区</li><li>小田地区</li><li>大庄地区</li><li>立花地区</li><li>武庫地区</li><li>園田地区</li></ul>
+        <p class="note" style="margin:0 0 22px">市内全域に対応するかどうか：<span class="tbd">確認中</span></p>
+        <h3>近隣のまち</h3>
+        <ul class="chips"><li>西宮市</li><li>伊丹市</li><li>大阪市（西淀川区など）</li><li>豊中市</li></ul>
+        <p class="note" style="margin:0">対応の可否と出張費：<span class="tbd">確認中</span></p>
+        <dl class="info">
+          <dt>屋号</dt><dd>アイユーパートナーズ</dd>
+          <dt>代表者</dt><dd><span class="tbd">公開前に記載</span></dd>
+          <dt>所在地</dt><dd>兵庫県尼崎市<span class="tbd">（以下 公開前に記載）</span></dd>
+          <dt>電話番号</dt><dd><span class="tbd">公開前に記載</span></dd>
+          <dt>受付時間・定休日</dt><dd><span class="tbd">公開前に記載</span></dd>
+          <dt>事業内容</dt><dd>ペットの火葬、お見送りのお手伝い、ご供養のご相談</dd>
+          <dt>届出・許可など</dt><dd><span class="tbd">確認中</span></dd>
+          <dt>納骨先・提携先</dt><dd><span class="tbd">確認中</span></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <figure class="consult-photo"><img src="images/c6_table.jpg" width="1536" height="1024" alt="明るいテーブルで、湯のみを前に向かい合う二人の手" loading="lazy"><figcaption class="cap">仮画像（生成AI）</figcaption></figure>
+  <div class="consult">
+    <div class="hd" style="margin-bottom:0"><span class="en">CONTACT</span><h2 id="contact-title">まずは、お気軽にご相談ください</h2></div>
+    <div class="ways">
+      <div><b>お電話</b><p><span class="tbd">公開前に記載</span></p></div>
+      <div><b>LINE</b><p><span class="tbd">導入するか確認中</span></p></div>
+      <div><b>フォーム</b><p>返信の目安：<span class="tbd">確認中</span></p></div>
+    </div>
+    <form class="ask" id="ask" novalidate>
+      <div class="two">
+        <div class="f"><label for="f-name">お名前<em>必須</em></label><input id="f-name" name="name" autocomplete="name"></div>
+        <div class="f"><label for="f-tel">電話番号<em>必須</em></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="two">
+        <div class="f"><label for="f-kind">ペットの種類</label><input id="f-kind" name="kind" placeholder="例：猫、柴犬、うさぎ"></div>
+        <div class="f"><label for="f-weight">体重の目安</label><select id="f-weight" name="weight"><option value="">選んでください</option><option>〜0.5kg</option><option>〜3kg</option><option>〜6kg</option><option>〜10kg</option><option>〜20kg</option><option>20kg〜</option><option>分からない</option></select></div>
+      </div>
+      <div class="f"><label for="f-plan">ご希望の見送り方</label><select id="f-plan" name="plan"><option value="">まだ決めていない</option><option>立会い個別火葬</option><option>一任個別火葬</option><option>合同火葬</option></select></div>
+      <div class="f"><label for="f-msg">ご相談の内容</label><textarea id="f-msg" name="message" placeholder="ご希望の日時や、気になっていることなど"></textarea></div>
+      <div class="submit"><button type="submit" class="pill">内容を確認する</button></div>
+      <p class="msg" id="ask-msg" role="status" aria-live="polite"></p>
+      <p class="note" style="text-align:center">このフォームは準備中のため、送信されません。個人情報の取り扱い：<span class="tbd">プライバシーポリシー 公開前に作成</span></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="brand">アイユーパートナーズ</span><br>兵庫県尼崎市　ペット火葬・お見送り</div>
+    <div><span class="tbd">プライバシーポリシー（準備中）</span><br>© アイユーパートナーズ</div>
+  </div>
+</footer>
+
+<a class="float" href="#contact">ご相談<small>電話・フォーム</small></a>
+<nav class="dock" aria-label="ご相談">
+  <a class="hot" href="#contact">電話で相談<small>番号は公開前に記載</small></a>
+  <a href="#price">料金を見る<small>参考価格</small></a>
+  <a href="#contact">フォーム<small>送信されません</small></a>
+</nav>
+
+<script>
+// 参考価格（確定前・税込）。並び：合同, 一任個別, 立会い個別
+var CLASSES = [
+  { w: '〜0.5kg', ex: '小鳥・ハムスターなど', p: [9000, 15000, 20000] },
+  { w: '〜3kg', ex: 'うさぎ・子猫・小型犬など', p: [14000, 22000, 28000] },
+  { w: '〜6kg', ex: '猫・小型犬など', p: [18000, 28000, 35000] },
+  { w: '〜10kg', ex: '中型犬など', p: [24000, 35000, 43000] },
+  { w: '〜20kg', ex: '中型〜大型犬など', p: [32000, 45000, 55000] },
+  { w: '20kg〜', ex: '大型犬など（受付の可否は確認中）', p: [null, null, null] }
+];
+function yen(v) { return v == null ? '要相談' : v.toLocaleString('ja-JP'); }
+var box = document.getElementById('weights');
+CLASSES.forEach(function (c, i) {
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.setAttribute('aria-pressed', i === 2 ? 'true' : 'false');
+  b.innerHTML = c.w + '<small>' + c.ex.replace(/（.*）/, '') + '</small>';
+  b.addEventListener('click', function () { pick(i); });
+  box.appendChild(b);
+});
+function pick(i) {
+  var c = CLASSES[i];
+  [].forEach.call(box.children, function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+  document.querySelectorAll('[data-plan]').forEach(function (el) {
+    var v = c.p[+el.getAttribute('data-plan')];
+    el.innerHTML = yen(v) + (v == null ? '' : '<em>円</em>');
+  });
+  document.querySelectorAll('.wlabel').forEach(function (el) { el.textContent = c.w + 'の場合'; });
+  document.getElementById('weights-note').textContent = 'いま表示中：' + c.w + '（' + c.ex + '）';
+}
+var rows = document.getElementById('price-rows');
+CLASSES.forEach(function (c) {
+  var tr = document.createElement('tr');
+  tr.innerHTML = '<th scope="row">' + c.w + '<small>' + c.ex + '</small></th>' + c.p.map(function (v) {
+    return '<td><span class="tbd">' + yen(v) + (v == null ? '' : '円') + '</span></td>';
+  }).join('');
+  rows.appendChild(tr);
+});
+document.getElementById('ask').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('ask-msg').textContent = '準備中のため、送信はされません。公開前に送信先を設定します。';
+});
+</script>
+</body>
+</html>
